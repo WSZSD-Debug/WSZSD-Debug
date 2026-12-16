@@ -34,7 +34,7 @@
 用光伏电站一年的 15 分钟级数据（约 2.8 万条样本）预测未来 15/30/60 分钟功率与置信区间。使用滞后、滚动统计和周期编码特征训练 LightGBM；在严格因果条件下，nRMSE 较持续性基线降低 **9.5% / 18.3% / 30.0%**。使用分位数回归 + Conformal 校准，并用滚动窗口在线校准把覆盖率提升到 **0.91 / 0.91 / 0.91**；另完成 36 个候选特征的泄漏审计与三轨因果对照。
 
 `Python` · `pandas` · `LightGBM` · `分位数回归` · `Conformal Prediction`  
-→ 代码与实验记录整理中
+→ [代码仓库](https://github.com/WSZSD-Debug/pv-power-forecast)（原始数据与论文稿不公开）
 
 ---
 
@@ -52,7 +52,3 @@
 - GitHub: [@WSZSD-Debug](https://github.com/WSZSD-Debug)
 
 如果你正在招聘 AI Agent / LLM 应用方向的实习生，欢迎联系我。
-
----
-
-<sub>最近更新：2026.12</sub>
