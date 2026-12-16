@@ -52,3 +52,7 @@
 - GitHub: [@WSZSD-Debug](https://github.com/WSZSD-Debug)
 
 如果你正在招聘 AI Agent / LLM 应用方向的实习生，欢迎联系我。
+
+---
+
+<sub>最近更新：2026.12</sub>
